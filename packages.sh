@@ -17,11 +17,13 @@ packages=(
     keychain openssh trash-cli curl wget unzip
     xdg-user-dirs psmisc jdk25-openjdk
     neovim tree-sitter-cli nodejs npm python
-    firefox chromium mission-center
+    firefox chromium mission-center spotify-launcher galculator qalculate-gtk
     thunar gvfs thunar-archive-plugin xarchiver unrar
     grim slurp swappy tesseract tesseract-data-eng
     wl-clipboard cliphist libnotify brightnessctl
     ttf-cascadia-mono-nerd noto-fonts noto-fonts-emoji
+    noto-fonts-cjk noto-fonts-extra ttf-liberation ttf-dejavu
+    ttf-carlito ttf-caladea ttf-nerd-fonts-symbols
     papirus-icon-theme gtk-update-icon-cache
     mesa vulkan-intel intel-media-driver
     nvidia-open nvidia-utils nvidia-prime

@@ -19,7 +19,7 @@ cp bash/.bashrc ~/.bashrc
 mkdir -p ~/.config/nvim
 cp nvim/init.lua ~/.config/nvim/init.lua
 mkdir -p ~/.config/hypr ~/.config/waybar ~/.config/wlogout ~/.config/rofi \
-         ~/.config/theme-switcher ~/.config/alacritty ~/.config/swappy
+         ~/.config/theme-switcher ~/.config/alacritty ~/.config/swappy ~/.config/mako
 cp -r hypr/* ~/.config/hypr/
 cp -r waybar/* ~/.config/waybar/
 cp -r wlogout/* ~/.config/wlogout/

@@ -16,6 +16,7 @@ set -euo pipefail
 cd "$(dirname "$0")"
 
 cp bash/.bashrc ~/.bashrc
+cp bash/.bash_profile ~/.bash_profile
 mkdir -p ~/.config/nvim
 cp nvim/init.lua ~/.config/nvim/init.lua
 mkdir -p ~/.config/hypr ~/.config/waybar ~/.config/wlogout ~/.config/rofi \
